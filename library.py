@@ -1,6 +1,7 @@
+# Library Inventory System
+## ASSIGNMENT THREE
 
-Library Inventory System
-ASSIGNMENT THREE
+
 #-------------------------------------------------------------
 # TASK 1: PROJECT SETUP + WELCOME MESSAGE
 # ------------------------------------------------------------
@@ -232,25 +233,3 @@ while True:
 
     else:
         print("Invalid choice. Try again.\n")
----------- Welcome to the Library Inventory System -----------
-
-
-1. Add Book
-2. Register Member
-3. Borrow Book
-4. Return Book
-5. View Library Report
-6. Exit
-
-Book added successfully.
-
-
-1. Add Book
-2. Register Member
-3. Borrow Book
-4. Return Book
-5. View Library Report
-6. Exit
-
-Goodbye!
- 
